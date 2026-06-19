@@ -1,0 +1,14 @@
+ 
+# React
+user-frontend/node_modules/
+user-frontend/build/
+
+# Spring Boot
+UserManagement/target/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
